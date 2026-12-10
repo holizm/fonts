@@ -1,0 +1,7 @@
+@font-face {
+    font-display: swap;
+    font-family: 'Reddit Sans';
+    font-style: normal;
+    font-weight: 400 900;
+    src: url('./latin.woff2') format('woff2');
+}
